@@ -1,0 +1,62 @@
+[
+  {
+    "question": "¿Cuál es la unidad básica de información en computación (0 o 1)?",
+    "options": ["Byte", "Bit", "Pixel", "Mega"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué significa 'IA' en tecnología?",
+    "options": ["Internet Avanzado", "Inteligencia Artificial", "Interfaz Azul", "Información Actual"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "Si un algoritmo dice: 'Si A entonces B', y A es falso, ¿qué pasa?",
+    "options": ["B ocurre", "Nada / Se ignora B", "La computadora explota", "A se vuelve verdadero"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué planeta es conocido como el Planeta Rojo y objetivo de colonización?",
+    "options": ["Venus", "Júpiter", "Marte", "Saturno"],
+    "correctIndex": 2,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué lenguaje de programación usa el símbolo '{' y '}' para bloques?",
+    "options": ["Python", "Java / C++", "HTML", "Basic"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué es un 'Algoritmo'?",
+    "options": ["Un virus informático", "Una parte del hardware", "Una serie de pasos para resolver un problema", "Un tipo de pantalla"],
+    "correctIndex": 2,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Cuál es el sistema binario?",
+    "options": ["Base 10 (0-9)", "Base 2 (0 y 1)", "Base 16 (Hexadecimal)", "Base 60"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué componente es considerado el 'cerebro' de una computadora?",
+    "options": ["Disco Duro", "Memoria RAM", "CPU (Procesador)", "Tarjeta Gráfica"],
+    "correctIndex": 2,
+    "difficulty": 1
+  },
+  {
+    "question": "En lógica booleana, ¿cuál es el resultado de: TRUE AND FALSE?",
+    "options": ["TRUE", "FALSE", "NULL", "ERROR"],
+    "correctIndex": 1,
+    "difficulty": 3
+  },
+  {
+    "question": "¿Qué velocidad es teóricamente insuperable en el universo?",
+    "options": ["La velocidad del sonido", "La velocidad de la luz", "La velocidad de internet", "1000 km/h"],
+    "correctIndex": 1,
+    "difficulty": 1
+  }
+]

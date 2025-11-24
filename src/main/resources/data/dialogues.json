@@ -1,0 +1,21 @@
+{
+  "intro": [
+    "¡ALERTA DE SISTEMA! Falla crítica en el Núcleo Temporal.",
+    "Escaneando entorno... Ubicación confirmada: Grecia Antigua, año 300 a.C.",
+    "Niveles de Energía Temporal: 0%. Imposible iniciar secuencia de retorno.",
+    "Aprendiz, el núcleo se alimenta de datos. Necesitamos recolectar CONOCIMIENTO HISTÓRICO puro para recargar el motor.",
+    "Sal al exterior y busca los Nodos de Información (Cofres). Ten cuidado, no alteres la línea temporal."
+  ],
+  "npc_greece": [
+    "¡Por Zeus! ¿Qué es esa extraña caja de metal que cayó del cielo?\n¿Eres un enviado del Olimpo?",
+    "No entiendo tu extraña ropa... Pero si buscas sabiduría,\nve a las ruinas del norte. Los filósofos guardan escritos antiguos allí."
+  ],
+  "npc_industrial": [
+    "¡Cuidado niño! No camines por aquí sin protección.\nEl humo de las fábricas es tóxico hoy.",
+    "Si buscas trabajo, el capataz está en el almacén.\nPero ten cuidado con las máquinas de vapor, muerden si te acercas mucho."
+  ],
+  "npc_future": [
+    "Unidad biológica detectada. ¿No tienes tu implante de identificación?",
+    "El acceso a la Ciudadela está restringido por el algoritmo maestro.\nNecesitas credenciales de nivel 5."
+  ]
+}

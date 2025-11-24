@@ -1,0 +1,87 @@
+📚 Inventario Maestro de Recursos: ChronoQuest
+Estado: Fase 1 (Sin Audio)
+Este documento es la "Biblia de Recursos" actual del proyecto. USO: Provee este contexto a la IA para que sepa exactamente qué archivos existen, sus dimensiones y su propósito visual.
+1. Reglas de Arte (Pixel Art 16-bit)
+•	Resolución Base: 16x16 píxeles (Unidad "Tile").
+•	Escalado de Motor: x3 (Se ven de 48x48 en pantalla).
+•	Formato: .png (Transparencia obligatoria).
+2. Inventario Detallado (src/main/resources/)
+📂 font/ (Tipografía)
+•	pixel_font.ttf
+o	Tipo: TrueType Font.
+o	Estilo: Bloques, retro, monospace.
+o	Uso: Renderizado de todo el texto del juego (Diálogos, HUD, Menús) para evitar el suavizado borroso de fuentes modernas.
+📂 data/ (Lógica Narrativa - JSON)
+•	dialogues.json
+o	Contenido: Textos de la intro ("¡Alerta! Sistemas críticos...") y charlas de NPCs.
+•	questions_greece.json
+o	Contenido: 20 Preguntas sobre Dioses (Zeus, Hades), Guerras Médicas y Filósofos.
+•	questions_industrial.json
+o	Contenido: 20 Preguntas sobre la Máquina de Vapor, Carbón y el Siglo XIX.
+•	questions_future.json
+o	Contenido: 20 Preguntas de Lógica matemática y Computación.
+📂 player/ (Sprites del Héroe)
+Dimensiones: [16x16] o [16x24] px.
+•	player_up_1.png a _3.png: Caminando hacia arriba. Se destaca la mochila marrón.
+•	player_down_1.png a _3.png: Caminando hacia abajo. Rostro visible, flequillo.
+•	player_left_1.png a _3.png: Perfil izquierdo. Paso animado.
+•	player_right_1.png a _3.png: Perfil derecho. Paso animado.
+📂 npc/ (Personajes Secundarios)
+Dimensiones: [16x16] px.
+•	woman3_up_1.png a _3.png: NPC Mujer (Caminata Arriba).
+•	woman3_down_1.png a _3.png: NPC Mujer (Caminata Abajo).
+•	woman3_left_1.png a _3.png: NPC Mujer (Caminata Izquierda).
+•	woman3_right_1.png a _3.png: NPC Mujer (Caminata Derecha).
+📂 tiles/ (Texturas de Mapa - Suelos y Paredes)
+Dimensiones: [16x16] px (ESTRICTO).
+🏛️ /tiles/greece/
+•	grass_base.png: Verde claro vibrante.
+•	grass_flower.png: Verde con 3 puntitos blancos (flores).
+•	dirt_path.png: Tierra marrón clara granulada.
+•	water_deep.png: [SÓLIDO] Azul oscuro plano.
+•	water_edge.png: Borde transparente con espuma blanca (para poner sobre agua).
+•	cliff_wall.png: [SÓLIDO] Roca gris vertical con grietas.
+•	marble_floor.png: Baldosa blanca con borde gris suave.
+⚙️ /tiles/industrial/
+•	cobblestone.png: Piedras grises oscuras repetitivas.
+•	brick_wall.png: [SÓLIDO] Ladrillos rojos desgastados.
+•	wood_floor.png: Madera marrón oscura vertical.
+•	toxic_waste.png: [SÓLIDO] Líquido verde neón burbujeante.
+🚀 /tiles/future/
+•	tech_grid.png: Fondo negro con cuadrícula cian brillante.
+•	metal_panel.png: Placa de acero limpia plateada.
+•	neon_wall.png: [SÓLIDO] Pared negra con línea de luz magenta.
+🛸 /tiles/hub/
+•	floor_metal.png: Rejilla gris industrial (Suelo de la nave).
+•	wall_tech.png: [SÓLIDO] Pared gris con pantalla azul pequeña.
+📂 objects/ (Interactivos con Colisión)
+Dimensiones: Variable.
+•	chest_closed.png [16x16]: Cofre de madera cerrado.
+•	chest_open.png [16x16]: Cofre abierto vacío.
+•	time_machine.png [48x48]: (Grande) Consola central circular. Ocupa 3x3 tiles.
+•	door_metal.png [16x32]: (Alta) Puerta gris cerrada. Ocupa 2 tiles de alto.
+•	key_card.png [16x16]: Tarjeta amarilla pequeña.
+📂 decoration/ (Solo Visuales)
+Dimensiones: Variable.
+•	ruins_column.png [16x32]: Columna griega blanca rota arriba.
+•	statue_head.png [16x16]: Cabeza de estatua en el suelo.
+•	bush_green.png [16x16]: Arbusto esférico.
+•	lamp_post.png [16x32]: Farola negra alta.
+•	gear_pile.png [16x16]: Montón de chatarra.
+📂 particles/ (Efectos Visuales)
+Dimensiones: [16x16] px.
+•	sparkle.png: Estrella amarilla de 4 puntas.
+•	smoke.png: Nube gris redondeada semitransparente.
+•	emote_exclamation.png: Signo "!" rojo flotante.
+📂 ui/ (Interfaz)
+•	dialog_box.png: Rectángulo negro (Opacity 80%) con borde blanco simple.
+•	portrait_player.png [48x48]: Cara detallada del héroe (Pixel Art alta resolución).
+•	heart_full.png [16x16]: Corazón rojo.
+•	heart_empty.png [16x16]: Corazón gris vacío.
+•	energy_bar_frame.png: Marco rectangular largo vacío.
+•	energy_bar_fill.png: Rectángulo azul sólido del mismo tamaño que el interior del marco.
+📂 backgrounds/ (Pantallas Completas)
+Dimensiones: [768x576] px.
+•	title_bg.png: Ilustración de la nave viajando por un túnel de colores.
+•	game_over_bg.png: Pantalla negra con grietas temporales violetas.
+•	victory_bg.png: El héroe en su laboratorio, sonriendo.

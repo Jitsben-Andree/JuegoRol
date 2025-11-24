@@ -1,0 +1,62 @@
+[
+  {
+    "question": "¿Qué máquina impulsó principalmente la Revolución Industrial?",
+    "options": ["Máquina de Escribir", "Máquina de Vapor", "Motor Eléctrico", "Computadora"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué mineral negro se usaba como combustible principal?",
+    "options": ["Oro", "Hierro", "Carbón", "Diamante"],
+    "correctIndex": 2,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Quién perfeccionó la máquina de vapor moderna?",
+    "options": ["Isaac Newton", "James Watt", "Thomas Edison", "Nikola Tesla"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué medio de transporte revolucionó el comercio terrestre en esta época?",
+    "options": ["El Automóvil", "El Avión", "El Ferrocarril (Tren)", "La Bicicleta"],
+    "correctIndex": 2,
+    "difficulty": 1
+  },
+  {
+    "question": "¿En qué país comenzó la Revolución Industrial?",
+    "options": ["Estados Unidos", "Francia", "Gran Bretaña", "Alemania"],
+    "correctIndex": 2,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué invento de Samuel Morse mejoró la comunicación a larga distancia?",
+    "options": ["El Teléfono", "El Telégrafo", "La Radio", "El Internet"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Cómo se llamaban los talleres grandes donde trabajaban muchos obreros?",
+    "options": ["Fábricas", "Gremios", "Oficinas", "Estudios"],
+    "correctIndex": 0,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué industria fue la primera en mecanizarse masivamente?",
+    "options": ["La Agrícola", "La Textil (Ropa)", "La Automotriz", "La Química"],
+    "correctIndex": 1,
+    "difficulty": 3
+  },
+  {
+    "question": "¿Qué clase social surgió con fuerza durante este periodo?",
+    "options": ["La Nobleza", "El Clero", "El Proletariado (Obreros)", "Los Samurai"],
+    "correctIndex": 2,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Quién inventó la bombilla eléctrica comercialmente viable?",
+    "options": ["Alexander Graham Bell", "Thomas Edison", "Benjamin Franklin", "Henry Ford"],
+    "correctIndex": 1,
+    "difficulty": 1
+  }
+]

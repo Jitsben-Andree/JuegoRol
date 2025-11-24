@@ -1,0 +1,62 @@
+[
+  {
+    "question": "¿Quién es considerado el rey de los dioses en la mitología griega?",
+    "options": ["Poseidón", "Hades", "Zeus", "Apolo"],
+    "correctIndex": 2,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué ciudad-estado era famosa por su disciplina militar y guerreros?",
+    "options": ["Atenas", "Esparta", "Corinto", "Tebas"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué filósofo fue maestro de Alejandro Magno?",
+    "options": ["Sócrates", "Platón", "Aristóteles", "Pitágoras"],
+    "correctIndex": 2,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Dónde vivían supuestamente los 12 dioses principales?",
+    "options": ["Monte Olimpo", "El Inframundo", "La Acrópolis", "Isla de Creta"],
+    "correctIndex": 0,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué evento deportivo se originó en la antigua Grecia en el año 776 a.C.?",
+    "options": ["La Maratón", "Los Juegos Olímpicos", "El Mundial", "La Lucha Libre"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Quién escribió la Ilíada y la Odisea?",
+    "options": ["Homero", "Hesíodo", "Sófocles", "Heródoto"],
+    "correctIndex": 0,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Qué regalo de madera usaron los griegos para invadir Troya?",
+    "options": ["Un Barco", "Un Caballo", "Una Torre", "Un Carro"],
+    "correctIndex": 1,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Diosa de la sabiduría y patrona de Atenas?",
+    "options": ["Hera", "Afrodita", "Artemisa", "Atenea"],
+    "correctIndex": 3,
+    "difficulty": 1
+  },
+  {
+    "question": "¿Qué instrumento matemático se asocia con Pitágoras?",
+    "options": ["La Brújula", "El Teorema de Triángulos", "El Telescopio", "La Pólvora"],
+    "correctIndex": 1,
+    "difficulty": 2
+  },
+  {
+    "question": "¿Cómo se llamaba la plaza pública y mercado de las ciudades griegas?",
+    "options": ["Foro", "Ágora", "Coliseo", "Estadio"],
+    "correctIndex": 1,
+    "difficulty": 3
+  }
+]
